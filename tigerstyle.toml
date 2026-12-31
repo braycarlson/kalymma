@@ -1,0 +1,5 @@
+extend_select = ["TS022", "TS026"]
+parameter_exempt_types = ["Argb", "GlobalName", "Int", "Keycode", "MonitorCount", "Opcode", "Point", "Rgb", "Shade", "Shade.Options", "std.process.Init", "Surface", "Surface.Options", "SyscallReturn", "TestFilters", "win32.LPARAM", "win32.RECT", "win32.WPARAM"]
+
+[extend-per-file-ignores]
+"src/platform/windows/win32.zig" = ["TS003"]
